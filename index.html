@@ -31,6 +31,9 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-ra
 article { border-bottom: 1px solid var(--line); padding: 1rem 0; }
 article:last-of-type { border-bottom: 0; }
 article p { margin: 0.25rem 0 0; color: var(--soft); }
+figure { margin: 1rem 0 0; }
+img { display: block; width: 100%; max-width: 24rem; height: auto; border-radius: 6px; }
+figcaption { margin-top: 0.5rem; color: var(--soft); font-size: 0.9375rem; }
 </style>
 </head>
 <body>
@@ -76,7 +79,11 @@ article p { margin: 0.25rem 0 0; color: var(--soft); }
     <article>
       <h3><a href="https://github.com/mlgraham/species-classifiers#the-hive-models">species-classifiers</a></h3>
       <p>Includes three hive guard models: small image models built to watch a beehive entrance and tell honeybees from the hornets and yellowjackets that hunt them. They cover 265 species and are sized for small camera boards, so no cloud is needed.</p>
-      <p>In photo tests, the one built for Google's Coral Edge TPU caught 344 of 360 hornets and yellowjackets (96%) and mistook 1 of 60 honeybees for a threat. Google's own insect model caught 117. Next is testing at a real hive.</p>
+      <p>In photo tests, the one built for Google's Coral Edge TPU caught 344 of 360 hornets and yellowjackets (96%) and mistook 1 of 60 honeybees for a threat. Google's own insect model caught 117.</p>
+      <figure>
+        <img src="/camera-prototype.jpg" width="1280" height="1707" alt="A small camera wired to a circuit board on a desk, beside a white 3D-printed case with a power relay on its side.">
+        <figcaption>A camera and relay prototype on my desk.</figcaption>
+      </figure>
     </article>
   </section>
 </main>
